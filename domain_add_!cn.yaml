@@ -1,4 +1,6 @@
 payload:
+    - +.dns.quad9.net
+
     - +.23img.com
     - +.static.redircdn.com
     - +.66img.cc
